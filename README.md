@@ -37,7 +37,7 @@ A collaborative e-commerce project using **Node.js, Express, MongoDB, HTML, CSS,
 
 ## Open Source
 
-- Contributed to [minigitCpp-project](https://github.com/Narottam-kumar12/minigitCpp-project) — [Pull Request #1](https://github.com/Narottam-kumar12/minigitCpp-project/pull/1) *(open; awaiting review)*
+- Contributed to [minigitCpp-project](https://github.com/Narottam-kumar12/minigitCpp-project) 
 
 ---
 
