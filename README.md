@@ -4,7 +4,7 @@
 
 I enjoy building practical software, exploring backend systems, and turning ideas into working applications. I’m focused on strengthening my problem-solving skills and building projects that demonstrate useful engineering.
 
-- 🔭 Building full-stack applications and Python-based developer tools
+- 🔭 Building full-stack applications
 - 🌱 Learning more about backend engineering, databases, and software design
 - 🤝 Interested in open-source contributions and collaborative projects
 - 📌 Explore my repositories and feel free to connect
