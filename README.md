@@ -1,6 +1,6 @@
 # Hi, I'm Adarsh 👋
 
-### Aspiring Software Developer | Full-Stack Development | Python | C++
+### Aspiring Software Developer | Full-Stack Development | C++ | Java | Python
 
 I enjoy building practical software, exploring backend systems, and turning ideas into working applications. I’m focused on strengthening my problem-solving skills and building projects that demonstrate useful engineering.
 
