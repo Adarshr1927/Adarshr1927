@@ -22,9 +22,6 @@ A full-stack campus-focused application built with **React, Node.js, Express, Mo
 ### [Payment Quality Monitor](https://github.com/Adarshr1927/payment-quality-monitor)
 A Python project for monitoring payment data quality with **SQLite and SQL-based checks**. Includes synthetic data and automated tests.
 
-### [Spotify Clone](https://github.com/Adarshr1927/Spotify-clone)
-A front-end UI recreation built with **HTML and CSS**, focused on layout and styling.
-
 ### [E-commerce Website](https://github.com/Adarshr1927/e--commerce-website-like-amazon)
 A collaborative e-commerce project using **Node.js, Express, MongoDB, HTML, CSS, and JavaScript**.
 
